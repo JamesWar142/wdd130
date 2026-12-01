@@ -1,6 +1,9 @@
+/*Univeral Changes*/
+
 #content{
     max-width: 1000px;
     margin: 0 auto;
+    font-family: Verdana; 
 }
 .logo{
     width: 80px;
@@ -9,17 +12,77 @@ nav{
     display: flex;
     justify-content: space-around;
 }
-
-
-#home-image{
-    width: 100%;
-}
 #almond-joy,#chocolate-peppermint,#oatmeal-chip,#salted-chip{
     width: 80px;
+    padding-left: 10px;
+    padding-right: 10px;
 }
 
+
+/*Home Page*/
+.home-banner{
+    display: grid;
+    font-size: 50px;
+    color: turquoise;
+}
+#home-image{
+    width: 100%;
+    grid-column: 1/2;
+    grid-row: 1/2;
+}
+.home-title{
+    grid-column: 1/2;
+    grid-row: 1/2;
+    text-align: center;
+}
+
+.about-title{
+    display: grid;
+    display: flex;
+    grid-template-columns: 1fr 1fr 1fr;
+    text-align: center;
+    justify-content: center;
+}
+.story-title{
+    display: grid;
+    display: flex;
+    grid-template-columns: 1fr 1fr 1fr;
+    text-align: center;
+    justify-content: center;
+}
+
+
+/*Flavors Page*/
 #cherry-image, #choc-chip-image, #peppermint-image,
 #churro-image, #coconut-lime-image, #cookies-n-cream-image,
 #mint-brownie-image, #smores-image{
+    padding: 20px;
     width: 200px;
+}
+.cookie-list{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    text-align: center;
+}
+
+
+/*Ordering Page*/
+.decor-cookies{
+    display: grid;
+    display:flex;
+    grid-template-columns: repeat(4,1fr);
+    justify-content: center;
+    gap: 10%;
+}
+.ordering-form{
+    padding: 15px;
+    font-size: 20px;
+    width: 90%;
+}
+input[type="text"]{
+    width: 50%;
+}
+input{
+    font-size: 18px;
 }
